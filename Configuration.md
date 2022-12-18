@@ -1,4 +1,4 @@
-Edit `.env` file and `authia.config.json` to add your configuration.
+Edit `.env` and `authia.config.json` to add your configurations.
 
 ## `authia.config.json`
 >```
