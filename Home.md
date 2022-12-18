@@ -3,4 +3,4 @@ Authia is a simple auth system which can be a template for your monolithic proje
 
 ## Development Technologies
 * NodeJS with Express
-* Mongodb
+* MongoDB
